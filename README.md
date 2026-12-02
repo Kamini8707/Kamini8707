@@ -6,9 +6,9 @@
 
 
 
-- 🌱 I’m currently learning **MERN Stack**
+- 🌱 I’m currently learning **Agentic AI**
 
-- 💬 Ask me about **C++, Data Structure and Algorithm**
+- 💬 Ask me about **C++, Data Structure and Algorithm, MERN Stack**
 
 - 📫 How to reach me **kaminiprajapati727@gmail.com**
 
